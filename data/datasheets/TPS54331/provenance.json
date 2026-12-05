@@ -1,0 +1,11 @@
+{
+  "part": "TPS54331",
+  "manufacturer": "Texas Instruments",
+  "lcsc": "C1355528",
+  "source_url": "https://www.ti.com/lit/ds/symlink/tps54331.pdf",
+  "provenance": "curated registry",
+  "fetched_at": "2026-12-05T10:32:43.589057+00:00",
+  "sha256": "cf72dfd0ac69eec645b7b493de628dc1c3aa66f5f925a2ea9be6bb5c38260730",
+  "bytes": 2098305,
+  "content_type": null
+}

@@ -1,0 +1,32 @@
+# Curated entry points for the first PowerProof vertical.
+# The datasheet downloader is intentionally allowed to refresh these files.
+# PDFs are not committed; the hash and fetch provenance are stored per run.
+parts:
+  TPS54331:
+    manufacturer: Texas Instruments
+    lcsc: C1355528
+    datasheet_url: https://www.ti.com/lit/ds/symlink/tps54331.pdf
+    product_url: https://www.ti.com/product/TPS54331
+    topology: buck
+    package_hint: SOIC-8 PowerPAD (DDA)
+    aliases: [TPS54331DDA, TPS54331DDAR, TPS54331DR]
+  TPS563201:
+    manufacturer: Texas Instruments
+    lcsc: C116592
+    datasheet_url: https://www.ti.com/lit/ds/symlink/tps563201.pdf
+    product_url: https://www.ti.com/product/TPS563201
+    topology: buck
+    package_hint: SOT-23-6 (DDC)
+    aliases: [TPS563201DDCR, TPS563201DDCT]
+  TPS61088:
+    manufacturer: Texas Instruments
+    lcsc: C87357
+    # TI's product/direct PDF endpoint currently returns 403/404 from this
+    # network.  LCSC hosts the manufacturer PDF; the provenance JSON records
+    # the mirror explicitly.
+    datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/7466a2af04454f0896e70eb827692387.pdf
+    product_url: https://www.ti.com/product/TPS61088
+    topology: boost
+    package_hint: VQFN-20 (RHL)
+    aliases: [TPS61088RHLR, TPS61088RHLT]
+

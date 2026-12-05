@@ -1,0 +1,49 @@
+# Preliminary design envelopes used only when the datasheet KB has not yet
+# supplied reviewed facts.  The planner records a warning whenever these
+# defaults are used.
+parts:
+  TPS54331:
+    topology: buck
+    vin_min_v: 3.5
+    vin_max_v: 28.0
+    iout_max_a: 3.0
+    vref_v: 0.8
+    fsw_default_hz: 570000
+    fsw_min_hz: 100000
+    fsw_max_hz: 570000
+    theta_ja_c_per_w: 48.7
+    current_limit_a: 3.5
+    synchronous: false
+    diode_drop_v: 0.5
+    source: "preliminary; verify against TPS54331 datasheet"
+  TPS563201:
+    topology: buck
+    vin_min_v: 4.5
+    vin_max_v: 17.0
+    iout_max_a: 3.0
+    vref_v: 0.768
+    fsw_default_hz: 580000
+    fsw_min_hz: 580000
+    fsw_max_hz: 580000
+    theta_ja_c_per_w: 80.0
+    current_limit_a: 4.2
+    synchronous: true
+    diode_drop_v: 0.0
+    source: "preliminary; verify against TPS563201 datasheet"
+  TPS61088:
+    topology: boost
+    vin_min_v: 2.7
+    vin_max_v: 12.0
+    vout_min_v: 4.5
+    vout_max_v: 12.6
+    iout_max_a: 3.0
+    vref_v: 1.204
+    fsw_default_hz: 600000
+    fsw_min_hz: 200000
+    fsw_max_hz: 2200000
+    theta_ja_c_per_w: 40.0
+    current_limit_a: 11.4
+    synchronous: true
+    diode_drop_v: 0.0
+    source: "preliminary; verify against TPS61088 datasheet"
+
