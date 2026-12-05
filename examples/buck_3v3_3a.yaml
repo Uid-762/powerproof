@@ -1,0 +1,28 @@
+name: buck-3v3-3a-high-efficiency
+topology: buck
+vin_min_v: 9
+vin_nom_v: 12
+vin_max_v: 16
+vout_v: 3.3
+iout_a: 3
+ripple_mv: 30
+efficiency_min: 0.90
+ambient_c: 25
+layers: 2
+board_width_mm: 50
+board_height_mm: 35
+isolated: false
+preferred_parts: [TPS563201]
+safety:
+  standard: GB/T 16935.1-2023
+  insulation: basic
+  pollution_degree: 2
+  material_group: IIIa
+  overvoltage_category: II
+  working_voltage_v: 16
+  peak_voltage_v: 16
+  frequency_hz: 50
+  altitude_m: 2000
+notes:
+  - Synchronous buck; target high efficiency and compact layout.
+
