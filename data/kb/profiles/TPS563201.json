@@ -1,0 +1,155 @@
+{
+  "part": "TPS563201",
+  "manufacturer": "Texas Instruments",
+  "lcsc": "C116592",
+  "package": "SOT-23-6 (DDC)",
+  "topology": "buck",
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps563201.pdf",
+  "datasheet_sha256": "42fa0d8b8ef467641f00e038929627da294e3824ddd4e93e19023a7c0df772fe",
+  "facts": [
+    {
+      "key": "package",
+      "value": "SOT-23-6 (DDC)",
+      "unit": null,
+      "page": 1,
+      "section": "Device Information",
+      "quote": "TPS563201 ECO DDC (SOT, 6) 1.6mm × 2.9mm",
+      "confidence": "high"
+    },
+    {
+      "key": "input_voltage",
+      "value": "4.5–17 V",
+      "unit": "V",
+      "page": 4,
+      "section": "Recommended Operating Conditions",
+      "quote": "VIN Supply input voltage range 4.5 17 V",
+      "confidence": "high"
+    },
+    {
+      "key": "output_current",
+      "value": "3 A",
+      "unit": null,
+      "page": 1,
+      "section": "Features",
+      "quote": "4.5-V to 17-V input, 3-A synchronous buck converter",
+      "confidence": "high"
+    },
+    {
+      "key": "reference_voltage",
+      "value": "0.768 V",
+      "unit": "V",
+      "page": 14,
+      "section": "Output Voltage Resistors Selection",
+      "quote": "VOUT = 0.768 × (1 + R1/R2)",
+      "confidence": "high"
+    },
+    {
+      "key": "switching_frequency",
+      "value": "580 kHz",
+      "unit": "Hz",
+      "page": 6,
+      "section": "Electrical Characteristics",
+      "quote": "Fsw Switching frequency VIN = 12 V, VO = 3.3 V, IO = 1 A 580 kHz",
+      "confidence": "high"
+    },
+    {
+      "key": "thermal_resistance",
+      "value": "92.6 °C/W",
+      "unit": "°C/W",
+      "page": 5,
+      "section": "Thermal Information",
+      "quote": "RθJA Junction-to-ambient thermal resistance 92.6 °C/W",
+      "confidence": "high"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "ving Notification of Documentation Updates....21",
+      "unit": null,
+      "page": 2,
+      "section": "Absolute Maximum Ratings",
+      "quote": "..................................................... 21 5.3 Recommended Operating Conditions.........................4 8.2 Receiving Notification of Documentation Updates....21 5.4 Thermal Information....................................................5 8.3 Support Resources..............................",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "VIN, EN –0.3 19 V",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "cifications 5.1 Absolute Maximum Ratings over operating free-air temperature range (unless otherwise noted)(1) MIN MAX UNIT VIN, EN –0.3 19 V VBST –0.3 25 V VBST (10 ns transient) –0.3 27 V Input voltage VBST (vs SW) –0.3 6 V VFB –0.3 6 V SW –2 19 V SW (10 ns",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "V Input voltage VBST (vs SW) –0.3 6 V",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "temperature range (unless otherwise noted)(1) MIN MAX UNIT VIN, EN –0.3 19 V VBST –0.3 25 V VBST (10 ns transient) –0.3 27 V Input voltage VBST (vs SW) –0.3 6 V VFB –0.3 6 V SW –2 19 V SW (10 ns transient) –3.5 21 V Operating junction temperature, TJ –40 150 °C Storage temperature,",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "TJ –40 150 °C",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "Input voltage VBST (vs SW) –0.3 6 V VFB –0.3 6 V SW –2 19 V SW (10 ns transient) –3.5 21 V Operating junction temperature, TJ –40 150 °C Storage temperature, Tstg –55 150 °C (1) Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damag",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "t JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD contro",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "0 V(ESD) Electrostatic discharge Charged-device model (CDM), per JEDEC specification JESD22- V ±1500 C101(2) (1) JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process. (2) JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process. 5.3 Re",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "t JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD contro",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "(1) JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process. (2) JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process. 5.3 Recommended Operating Conditions over operating free-air temperature range (unless otherwise noted) MIN NOM MAX",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "VIN Supply input voltage range 4.5 17 V",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "ss. 5.3 Recommended Operating Conditions over operating free-air temperature range (unless otherwise noted) MIN NOM MAX UNIT VIN Supply input voltage range 4.5 17 V VBST –0.1 23 VBST (10 ns transient) –0.1 26 VBST (vs SW) –0.1 5.5 VI Input voltage range EN –0.1 17 V VFB –0.1 5.5 SW –1",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "TJ Operating junction temperature –40 125 °C",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": ") –0.1 26 VBST (vs SW) –0.1 5.5 VI Input voltage range EN –0.1 17 V VFB –0.1 5.5 SW –1.8 17 SW (10 ns transient) –3.5 20 TJ Operating junction temperature –40 125 °C 4 Submit Document Feedback Copyright © 2024 Texas Instruments Incorporated Product Folder Links: TPS563201 TPS563208",
+      "confidence": "low"
+    },
+    {
+      "key": "output_voltage",
+      "value": "1.05 V",
+      "unit": "V",
+      "page": 14,
+      "section": "TPS563201, TPS563208\nSLVSD90B – DECEMBER 2015 – REVISED SEPTEMBER 2024 www.ti.com\n\n 7.2.1 Design Requirements\n\n Table 7-1 shows the design parameters for this a",
+      "quote": "sign parameters for this application. Table 7-1. Design Parameters PARAMETER EXAMPLE VALUE Input voltage range 4.5 to 17 V Output voltage 1.05 V Transient response, 1.5-A load step ΔVout = ±5% Input ripple voltage 400 mV Output ripple voltage 30 mV Output current ra",
+      "confidence": "medium"
+    }
+  ],
+  "pins": {},
+  "abs_max": {},
+  "recommended": {},
+  "review_status": "machine_draft",
+  "notes": [
+    "Facts are extracted with regex and must be checked against the cited page.",
+    "Curated facts, when present, override matching regex hits and retain their datasheet page citations.",
+    "Pin mapping and reference-design values require a model-assisted or human review pass."
+  ]
+}

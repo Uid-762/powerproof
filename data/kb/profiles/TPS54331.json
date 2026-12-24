@@ -1,0 +1,164 @@
+{
+  "part": "TPS54331",
+  "manufacturer": "Texas Instruments",
+  "lcsc": "C1355528",
+  "package": "SOIC-8 PowerPAD (DDA)",
+  "topology": "buck",
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps54331.pdf",
+  "datasheet_sha256": "cf72dfd0ac69eec645b7b493de628dc1c3aa66f5f925a2ea9be6bb5c38260730",
+  "facts": [
+    {
+      "key": "package",
+      "value": "SOIC-8 PowerPAD (DDA)",
+      "unit": null,
+      "page": 1,
+      "section": "Device Information",
+      "quote": "thermally-enhanced SOIC8 PowerPAD™ integrated circuit package",
+      "confidence": "high"
+    },
+    {
+      "key": "input_voltage",
+      "value": "3.5–28 V",
+      "unit": "V",
+      "page": 4,
+      "section": "Recommended Operating Conditions",
+      "quote": "Operating input voltage on (VIN pin) 3.5 28 V",
+      "confidence": "high"
+    },
+    {
+      "key": "output_current",
+      "value": "3 A",
+      "unit": null,
+      "page": 1,
+      "section": "Features",
+      "quote": "3-A, 28-V Input, Step Down DC-DC Converter",
+      "confidence": "high"
+    },
+    {
+      "key": "output_voltage",
+      "value": "0.8 V minimum",
+      "unit": "V",
+      "page": 9,
+      "section": "Detailed Description",
+      "quote": "The output voltage can be stepped down to as low as the reference voltage.",
+      "confidence": "high"
+    },
+    {
+      "key": "reference_voltage",
+      "value": "0.8 V",
+      "unit": "V",
+      "page": 10,
+      "section": "Voltage Reference (VREF)",
+      "quote": "The typical voltage reference is designed at 0.8 V.",
+      "confidence": "high"
+    },
+    {
+      "key": "switching_frequency",
+      "value": "570 kHz",
+      "unit": "Hz",
+      "page": 10,
+      "section": "Fixed-Frequency PWM Control",
+      "quote": "The internal switching frequency of the TPS54331 device is fixed at 570 kHz.",
+      "confidence": "high"
+    },
+    {
+      "key": "thermal_resistance",
+      "value": "48.7 °C/W",
+      "unit": "°C/W",
+      "page": 5,
+      "section": "Thermal Information",
+      "quote": "RθJA Junction-to-ambient thermal resistance 116.3 48.7 °C/W",
+      "confidence": "high"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "ving Notification of Documentation Updates....28",
+      "unit": null,
+      "page": 2,
+      "section": "Absolute Maximum Ratings",
+      "quote": "....................................... 28 6.5 Electrical Characteristics.............................................5 9.3 Receiving Notification of Documentation Updates....28 6.6 Switching Characteristics............................................6 9.4 Trademarks.......................................",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "VIN –0.3 30",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "ifications 6.1 Absolute Maximum Ratings over operating free-air temperature range (unless otherwise noted) (1) MIN MAX UNIT VIN –0.3 30 EN –0.3 6 BOOT 38 Input voltage V VSENSE –0.3 3 COMP –0.3 3 SS –0.3 3 BOOT-PH 8 Output voltage PH –0.6 30 V PH (1",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "TJ –40 150 °C",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "BOOT 100 mA Source current VSENSE 10 μA PH 9 A VIN 9 A Sink current COMP 100 μA SS 200 Operating junction temperature, TJ –40 150 °C Storage temperature range, Tstg –65 150 °C (1) Stresses beyond those listed under absolute maximum ratings may cause permanent",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "t JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD contro",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "tic V(ESD) discharge Charged device model (CDM), per JEDEC specification JESD22- –500 500 V C101, all pins(2) (1) JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process. (2) JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process. 6.3 R",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "t JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD contro",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "(1) JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process. (2) JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process. 6.3 Recommended Operating Conditions over operating free-air temperature range (unless otherwise noted) MIN MAX UN",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "VIN pin) 3.5 28 V",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "ating Conditions over operating free-air temperature range (unless otherwise noted) MIN MAX UNIT Operating input voltage on (VIN pin) 3.5 28 V TJ Operating junction temperature –40 150 °C 4 Submit Document Feedback Copyright © 2023 Texas Instruments Incorporated Produ",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "TJ Operating junction temperature –40 150 °C",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "over operating free-air temperature range (unless otherwise noted) MIN MAX UNIT Operating input voltage on (VIN pin) 3.5 28 V TJ Operating junction temperature –40 150 °C 4 Submit Document Feedback Copyright © 2023 Texas Instruments Incorporated Product Folder Links: TPS54331",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "VIN(MAX) + 0.5 V. The peak current must be greater",
+      "unit": null,
+      "page": 20,
+      "section": "Absolute Maximum Ratings",
+      "quote": "bsolute maximum ratings for the application. The reverse voltage must be higher than the maximum voltage at the PH pin, which is VIN(MAX) + 0.5 V. The peak current must be greater than IOUT(MAX) plus half the peak-to peak-inductor current. The forward-voltage drop must be small for higher efficiencies. The",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "IOUT(MAX) plus half the peak-to peak-inductor current. The forward-voltage drop must",
+      "unit": null,
+      "page": 20,
+      "section": "Absolute Maximum Ratings",
+      "quote": "voltage must be higher than the maximum voltage at the PH pin, which is VIN(MAX) + 0.5 V. The peak current must be greater than IOUT(MAX) plus half the peak-to peak-inductor current. The forward-voltage drop must be small for higher efficiencies. The catch diode conduction time is (typically) longer than the high-side FET on time, so atten",
+      "confidence": "low"
+    }
+  ],
+  "pins": {},
+  "abs_max": {},
+  "recommended": {},
+  "review_status": "machine_draft",
+  "notes": [
+    "Facts are extracted with regex and must be checked against the cited page.",
+    "Curated facts, when present, override matching regex hits and retain their datasheet page citations.",
+    "Pin mapping and reference-design values require a model-assisted or human review pass."
+  ]
+}

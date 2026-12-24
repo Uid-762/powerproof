@@ -1,0 +1,133 @@
+# Facts extracted from the downloaded manufacturer PDFs and pinned to a page.
+# These remain a machine draft until a qualified engineer signs the checklist.
+parts:
+  TPS54331:
+    package: "SOIC-8 PowerPAD (DDA)"
+    facts:
+      - key: package
+        value: "SOIC-8 PowerPAD (DDA)"
+        page: 1
+        section: "Device Information"
+        quote: "thermally-enhanced SOIC8 PowerPAD™ integrated circuit package"
+        confidence: high
+      - key: input_voltage
+        value: "3.5–28 V"
+        unit: V
+        page: 4
+        section: "Recommended Operating Conditions"
+        quote: "Operating input voltage on (VIN pin) 3.5 28 V"
+        confidence: high
+      - key: output_current
+        value: "3 A"
+        page: 1
+        section: "Features"
+        quote: "3-A, 28-V Input, Step Down DC-DC Converter"
+        confidence: high
+      - key: output_voltage
+        value: "0.8 V minimum"
+        unit: V
+        page: 9
+        section: "Detailed Description"
+        quote: "The output voltage can be stepped down to as low as the reference voltage."
+        confidence: high
+      - key: reference_voltage
+        value: "0.8 V"
+        unit: V
+        page: 10
+        section: "Voltage Reference (VREF)"
+        quote: "The typical voltage reference is designed at 0.8 V."
+        confidence: high
+      - key: switching_frequency
+        value: "570 kHz"
+        unit: Hz
+        page: 10
+        section: "Fixed-Frequency PWM Control"
+        quote: "The internal switching frequency of the TPS54331 device is fixed at 570 kHz."
+        confidence: high
+      - key: thermal_resistance
+        value: "48.7 °C/W"
+        unit: "°C/W"
+        page: 5
+        section: "Thermal Information"
+        quote: "RθJA Junction-to-ambient thermal resistance 116.3 48.7 °C/W"
+        confidence: high
+  TPS563201:
+    package: "SOT-23-6 (DDC)"
+    facts:
+      - key: package
+        value: "SOT-23-6 (DDC)"
+        page: 1
+        section: "Device Information"
+        quote: "TPS563201 ECO DDC (SOT, 6) 1.6mm × 2.9mm"
+        confidence: high
+      - key: input_voltage
+        value: "4.5–17 V"
+        unit: V
+        page: 4
+        section: "Recommended Operating Conditions"
+        quote: "VIN Supply input voltage range 4.5 17 V"
+        confidence: high
+      - key: output_current
+        value: "3 A"
+        page: 1
+        section: "Features"
+        quote: "4.5-V to 17-V input, 3-A synchronous buck converter"
+        confidence: high
+      - key: reference_voltage
+        value: "0.768 V"
+        unit: V
+        page: 14
+        section: "Output Voltage Resistors Selection"
+        quote: "VOUT = 0.768 × (1 + R1/R2)"
+        confidence: high
+      - key: switching_frequency
+        value: "580 kHz"
+        unit: Hz
+        page: 6
+        section: "Electrical Characteristics"
+        quote: "Fsw Switching frequency VIN = 12 V, VO = 3.3 V, IO = 1 A 580 kHz"
+        confidence: high
+      - key: thermal_resistance
+        value: "92.6 °C/W"
+        unit: "°C/W"
+        page: 5
+        section: "Thermal Information"
+        quote: "RθJA Junction-to-ambient thermal resistance 92.6 °C/W"
+        confidence: high
+  TPS61088:
+    package: "VQFN-20 (RHL)"
+    facts:
+      - key: package
+        value: "VQFN-20 (RHL)"
+        page: 3
+        section: "Pin Configuration and Functions"
+        quote: "RHL Package 20 Pin VQFN With Thermal Pad"
+        confidence: high
+      - key: input_voltage
+        value: "2.7–12 V"
+        unit: V
+        page: 4
+        section: "Recommended Operating Conditions"
+        quote: "VIN Input voltage range 2.7 12 V"
+        confidence: high
+      - key: output_voltage
+        value: "4.5–12.6 V"
+        unit: V
+        page: 4
+        section: "Recommended Operating Conditions"
+        quote: "VOUT Output voltage range 4.5 12.6 V"
+        confidence: high
+      - key: reference_voltage
+        value: "1.204 V"
+        unit: V
+        page: 5
+        section: "Electrical Characteristics"
+        quote: "VREF Reference voltage at the FB pin PWM mode 1.186 1.204 1.222 V"
+        confidence: high
+      - key: thermal_resistance
+        value: "38.8 °C/W"
+        unit: "°C/W"
+        page: 4
+        section: "Thermal Information"
+        quote: "RθJA Junction-to-ambient thermal resistance 38.8 °C/W"
+        confidence: high

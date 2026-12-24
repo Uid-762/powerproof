@@ -1,0 +1,28 @@
+name: buck-5v2a-low-cost
+topology: buck
+vin_min_v: 9
+vin_nom_v: 12
+vin_max_v: 18
+vout_v: 5
+iout_a: 2
+ripple_mv: 50
+efficiency_min: 0.85
+ambient_c: 25
+layers: 2
+board_width_mm: 50
+board_height_mm: 35
+isolated: false
+preferred_parts: [TPS54331]
+safety:
+  standard: GB/T 16935.1-2023
+  insulation: basic
+  pollution_degree: 2
+  material_group: IIIa
+  overvoltage_category: II
+  working_voltage_v: 18
+  peak_voltage_v: 18
+  frequency_hz: 50
+  altitude_m: 2000
+notes:
+  - Low-cost non-synchronous buck; external Schottky required.
+

@@ -1,0 +1,137 @@
+{
+  "part": "TPS61088",
+  "manufacturer": "Texas Instruments",
+  "lcsc": "C87357",
+  "package": "VQFN-20 (RHL)",
+  "topology": "boost",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/7466a2af04454f0896e70eb827692387.pdf",
+  "datasheet_sha256": "fd51e71c2b1284d7c7c3ee0d27a31c8e95f18297980f0071cdc4d9c5d826fc35",
+  "facts": [
+    {
+      "key": "package",
+      "value": "VQFN-20 (RHL)",
+      "unit": null,
+      "page": 3,
+      "section": "Pin Configuration and Functions",
+      "quote": "RHL Package 20 Pin VQFN With Thermal Pad",
+      "confidence": "high"
+    },
+    {
+      "key": "input_voltage",
+      "value": "2.7–12 V",
+      "unit": "V",
+      "page": 4,
+      "section": "Recommended Operating Conditions",
+      "quote": "VIN Input voltage range 2.7 12 V",
+      "confidence": "high"
+    },
+    {
+      "key": "output_voltage",
+      "value": "4.5–12.6 V",
+      "unit": "V",
+      "page": 4,
+      "section": "Recommended Operating Conditions",
+      "quote": "VOUT Output voltage range 4.5 12.6 V",
+      "confidence": "high"
+    },
+    {
+      "key": "reference_voltage",
+      "value": "1.204 V",
+      "unit": "V",
+      "page": 5,
+      "section": "Electrical Characteristics",
+      "quote": "VREF Reference voltage at the FB pin PWM mode 1.186 1.204 1.222 V",
+      "confidence": "high"
+    },
+    {
+      "key": "thermal_resistance",
+      "value": "38.8 °C/W",
+      "unit": "°C/W",
+      "page": 4,
+      "section": "Thermal Information",
+      "quote": "RθJA Junction-to-ambient thermal resistance 38.8 °C/W",
+      "confidence": "high"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "VIN, SW, FSW, VOUT –0.3 14.5",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "7.1 Absolute Maximum Ratings over operating free-air temperature (unless otherwise noted) (1) MIN MAX UNIT BOOT –0.3 SW + 7 VIN, SW, FSW, VOUT –0.3 14.5 Voltage(2) V EN, VCC, SS, COMP, MODE –0.3 7 ILIM, FB –0.3 3.6 TJ Operating junction temperature –40 150 °C Tstg Storage te",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "TJ Operating junction temperature –40 150 °C",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "IN MAX UNIT BOOT –0.3 SW + 7 VIN, SW, FSW, VOUT –0.3 14.5 Voltage(2) V EN, VCC, SS, COMP, MODE –0.3 7 ILIM, FB –0.3 3.6 TJ Operating junction temperature –40 150 °C Tstg Storage temperature –65 150 °C (1) Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "t JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD contro",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "1) ±2000 V(ESD) V discharge Charged device model (CDM), per JEDEC specification JESD22-C101, all pins(2) ±500 (1) JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process. (2) JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process. 7.3 Rec",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "t JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD contro",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "(1) JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process. (2) JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process. 7.3 Recommended Operating Conditions over operating free-air temperature range (unless otherwise noted) MIN NOM MAX",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "VIN Input voltage range 2.7 12 V",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "s. 7.3 Recommended Operating Conditions over operating free-air temperature range (unless otherwise noted) MIN NOM MAX UNIT VIN Input voltage range 2.7 12 V VOUT Output voltage range 4.5 12.6 V L Inductance, effective value 0.47 2.2 10 µH CI Input capacitance, effective value 10 µ",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "VOUT Output voltage range 4.5 12.6 V",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "itions over operating free-air temperature range (unless otherwise noted) MIN NOM MAX UNIT VIN Input voltage range 2.7 12 V VOUT Output voltage range 4.5 12.6 V L Inductance, effective value 0.47 2.2 10 µH CI Input capacitance, effective value 10 µF CO Output capacitance, effective va",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "TJ Operating junction temperature –40 125 °C",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "ective value 0.47 2.2 10 µH CI Input capacitance, effective value 10 µF CO Output capacitance, effective value 6.8 47 1000 µF TJ Operating junction temperature –40 125 °C 7.4 Thermal Information TPS61088 THERMAL METRIC(1) RHL (VQFN) UNIT 20 PINS RθJA Junction-to-ambient thermal resistance 38",
+      "confidence": "low"
+    },
+    {
+      "key": "absolute_maximum",
+      "value": "T Junction-to-top characterization parameter 0.6 °C/W",
+      "unit": null,
+      "page": 4,
+      "section": "Absolute Maximum Ratings",
+      "quote": "38.8 °C/W RθJC(top) Junction-to-case (top) thermal resistance 39.8 °C/W RθJB Junction-to-board thermal resistance 15.5 °C/W ψJT Junction-to-top characterization parameter 0.6 °C/W ψJB Junction-to-board characterization parameter 15.5 °C/W RθJC(bot) Junction-to-case (bottom) thermal resistance 3.1 °C/W (1)",
+      "confidence": "low"
+    }
+  ],
+  "pins": {},
+  "abs_max": {},
+  "recommended": {},
+  "review_status": "machine_draft",
+  "notes": [
+    "Facts are extracted with regex and must be checked against the cited page.",
+    "Curated facts, when present, override matching regex hits and retain their datasheet page citations.",
+    "Pin mapping and reference-design values require a model-assisted or human review pass."
+  ]
+}

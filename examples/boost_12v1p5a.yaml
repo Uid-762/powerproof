@@ -1,0 +1,28 @@
+name: boost-12v1p5a
+topology: boost
+vin_min_v: 4.5
+vin_nom_v: 5
+vin_max_v: 5.5
+vout_v: 12
+iout_a: 1.5
+ripple_mv: 60
+efficiency_min: 0.88
+ambient_c: 25
+layers: 2
+board_width_mm: 50
+board_height_mm: 35
+isolated: false
+preferred_parts: [TPS61088]
+safety:
+  standard: GB/T 16935.1-2023
+  insulation: basic
+  pollution_degree: 2
+  material_group: IIIa
+  overvoltage_category: I
+  working_voltage_v: 12
+  peak_voltage_v: 12
+  frequency_hz: 50
+  altitude_m: 2000
+notes:
+  - Synchronous boost; 2-layer, input current up to roughly 4 A.
+

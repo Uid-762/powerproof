@@ -1,0 +1,37 @@
+{
+  "name": "hv_400v_fail_demo",
+  "units": "mm",
+  "board_outline": [
+    {"x": 0, "y": 0},
+    {"x": 50, "y": 0},
+    {"x": 50, "y": 35},
+    {"x": 0, "y": 35}
+  ],
+  "nets": {
+    "HV": {"name": "HV", "working_voltage_v": 400, "peak_voltage_v": 400, "frequency_hz": 50, "safety_class": "hazardous"},
+    "GND": {"name": "GND", "working_voltage_v": 0, "peak_voltage_v": 0, "frequency_hz": 50, "safety_class": "selv"}
+  },
+  "objects": [
+    {
+      "id": "U1.1",
+      "net": "HV",
+      "layer": "TOP",
+      "kind": "pad",
+      "component": "U1",
+      "pin": "1",
+      "geometry": {"kind": "rect", "x": 10, "y": 17.5, "w": 1.2, "h": 1.2}
+    },
+    {
+      "id": "C1.2",
+      "net": "GND",
+      "layer": "TOP",
+      "kind": "pad",
+      "component": "C1",
+      "pin": "2",
+      "geometry": {"kind": "rect", "x": 13, "y": 17.5, "w": 1.2, "h": 1.2}
+    }
+  ],
+  "source": "synthetic safety test fixture",
+  "metadata": {"purpose": "3 mm centre spacing is below 400 V reinforced creepage"}
+}
+

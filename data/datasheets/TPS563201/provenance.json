@@ -1,0 +1,11 @@
+{
+  "part": "TPS563201",
+  "manufacturer": "Texas Instruments",
+  "lcsc": "C116592",
+  "source_url": "https://www.ti.com/lit/ds/symlink/tps563201.pdf",
+  "provenance": "curated registry",
+  "fetched_at": "2026-12-05T10:32:13.341610+00:00",
+  "sha256": "42fa0d8b8ef467641f00e038929627da294e3824ddd4e93e19023a7c0df772fe",
+  "bytes": 1527700,
+  "content_type": null
+}
